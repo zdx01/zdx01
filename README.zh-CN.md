@@ -1,10 +1,7 @@
 <p align="right"><a href="README.md">English</a></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-zh-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-zh-light.svg">
-  <img alt="Zapere Zepei — Sapere aude" src="assets/banner-zh-dark.svg" width="100%">
-</picture>
+![Zapere Zepei — Sapere aude](./assets/banner-zh-dark.svg#gh-dark-mode-only)
+![Zapere Zepei — Sapere aude](./assets/banner-zh-light.svg#gh-light-mode-only)
 
 ## 01 / 作品选集
 
