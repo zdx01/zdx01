@@ -1,7 +1,8 @@
 <p align="right"><a href="README.zh-CN.md">简体中文</a></p>
 
-![Zapere Zepei — Sapere aude](./assets/banner-en-dark.svg#gh-dark-mode-only)
-![Zapere Zepei — Sapere aude](./assets/banner-en-light.svg#gh-light-mode-only)
+![Zapere Zepei — Sapere aude](./assets/banner-en-dark.svg)
+
+<p align="right"><sub><a href="assets/banner-en-light.svg">Light edition</a></sub></p>
 
 ## 01 / Selected Works
 

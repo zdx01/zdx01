@@ -1,7 +1,8 @@
 <p align="right"><a href="README.md">English</a></p>
 
-![Zapere Zepei — Sapere aude](./assets/banner-zh-dark.svg#gh-dark-mode-only)
-![Zapere Zepei — Sapere aude](./assets/banner-zh-light.svg#gh-light-mode-only)
+![Zapere Zepei — Sapere aude](./assets/banner-zh-dark.svg)
+
+<p align="right"><sub><a href="assets/banner-zh-light.svg">浅色横幅</a></sub></p>
 
 ## 01 / 作品选集
 
